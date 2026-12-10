@@ -34,11 +34,11 @@ Aplikasi dapat diakses secara publik melalui tautan berikut:
 ## 📸 Dokumentasi / Tangkapan Layar Aplikasi
 | Halaman Login Multi-Peran | Dashboard Siswa |
 | :---: | :---: |
-| ![Login](screenshotslogin.png) | ![Siswa](screenshotssiswa.png) |
+| ![Login](screenshots/screenshotsadmin.png) | ![Siswa](screenshots/screenshotssiswa.png) |
 
 | Dashboard Guru BK | Dashboard Admin |
 | :---: | :---: |
-| ![Guru BK](screenshotsbk.png) | ![Admin](screenshotsadmin.png) |
+| ![Guru BK](screenshots/screenshotsbk.png) | ![Admin](screenshots/screenshotsadmin.png) |
 
 ---
 
