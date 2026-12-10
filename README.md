@@ -1,5 +1,5 @@
-# sip-sma
-adminis 
+# sistem pemilihan peminatan sma
+administrasi digital
 
 Aplikasi sistem informasi berbasis web untuk mendigitalisasi proses pemilihan mata pelajaran pilihan Fase F di SMA. Sistem ini menghubungkan **Siswa**, **Guru Bimbingan Konseling (BK)**, dan **Admin Sekolah** dalam satu alur kerja terpadu.
 
